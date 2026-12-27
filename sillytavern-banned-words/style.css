@@ -1,0 +1,108 @@
+.bw-settings {
+    margin-bottom: 8px;
+}
+
+.bw-settings > summary {
+    cursor: pointer;
+    padding: 6px 8px;
+    border-radius: 6px;
+    background: var(--SmartThemeBlurTintColor, rgba(128, 128, 128, 0.12));
+    list-style: none;
+    user-select: none;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.bw-settings > summary::-webkit-details-marker {
+    display: none;
+}
+
+.bw-settings > summary::before {
+    content: "▸";
+    font-size: 12px;
+    opacity: 0.8;
+    transition: transform 0.15s ease;
+}
+
+.bw-settings[open] > summary::before {
+    transform: rotate(90deg);
+}
+
+.bw-content {
+    padding: 8px 4px 4px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.bw-row {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.bw-row label {
+    white-space: nowrap;
+}
+
+.bw-row .text_pole {
+    flex: 1;
+    min-width: 0;
+}
+
+.bw-actions {
+    justify-content: space-between;
+}
+
+.bw-count {
+    font-size: 12px;
+    opacity: 0.7;
+}
+
+.bw-hint {
+    font-size: 12px;
+    line-height: 1.4;
+    opacity: 0.65;
+}
+
+#bw-word-list {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    max-height: 220px;
+    overflow-y: auto;
+    padding-right: 2px;
+}
+
+.bw-word-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    padding: 4px 8px;
+    border-radius: 6px;
+    background: rgba(128, 128, 128, 0.14);
+}
+
+.bw-word-text {
+    flex: 1;
+    word-break: break-all;
+}
+
+.bw-word-del {
+    cursor: pointer;
+    opacity: 0.65;
+    padding: 2px 4px;
+}
+
+.bw-word-del:hover {
+    opacity: 1;
+    color: #ff5555;
+}
+
+.bw-empty {
+    font-size: 12px;
+    opacity: 0.6;
+    padding: 4px 2px;
+}
